@@ -1,0 +1,21 @@
+[
+  {
+    "id": "ivanov",
+    "full_name": "Иванов Иван Иванович",
+    "email": "ivanov@company.ru",
+    "aliases": ["Иванов", "Иван Иванович", "Ваня Иванов"]
+  },
+  {
+    "id": "petrova",
+    "full_name": "Петрова Анна Сергеевна",
+    "email": "petrova@company.ru",
+    "aliases": ["Петрова", "Анна Петрова", "Аня"]
+  },
+  {
+    "id": "sidorov",
+    "full_name": "Сидоров Пётр Андреевич",
+    "email": "sidorov@company.ru",
+    "aliases": ["Сидоров", "Пётр Сидоров", "Петя Сидоров"]
+  }
+]
+
